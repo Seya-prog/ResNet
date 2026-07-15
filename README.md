@@ -72,3 +72,10 @@ This runs a forward pass on a dummy batch and prints output shape and
 trainable parameter count for both models, so you can confirm the code
 works before committing to a full training run.
 
+## figures and and results
+
+![Accuracy curve](outputs/accuracy_curves.png)
+![Training Loss Curves](outputs/loss_curves.png)
+![Confusion Matrix for the Plain CNN](outputs/confusion_matrix_PlainCNN.png) ![Confusion Matrix for Resnet](outputs/confusion_matrix_ResNet.png)
+
+[Comparison Table](outputs/comparison_table.csv)

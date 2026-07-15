@@ -1,0 +1,3 @@
+Model,Trainable Params,Final Test Accuracy,Training Time (min),Best Val Accuracy
+PlainCNN,269722,0.8731,6.40,0.8726
+ResNet,272474,0.8869,6.52,0.8886
