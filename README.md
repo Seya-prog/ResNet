@@ -33,6 +33,7 @@ for a quicker (lower-accuracy) run.
 ```bash
 cd src
 python train.py --epochs 20 --batch-size 128 --lr 0.1
+        aslo use this link to run it on colab https://colab.research.google.com/drive/1wIsmVsl6_HXJYodWPCR6lcSCf_dU5a7b?usp=sharing
 ```
 
 The first run downloads CIFAR-10 automatically (via `torchvision.datasets.CIFAR10`,
